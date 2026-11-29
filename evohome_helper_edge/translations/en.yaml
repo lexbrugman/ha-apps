@@ -16,7 +16,7 @@ configuration:
       away_mode:
         name: Away mode
         description: >-
-          The Evohome mode to switch to when no-one is home: "away", "eco" (economy) or "custom".
+          The Evohome mode to switch to when no-one is home: "away", "eco" (economy), "custom" or "off".
   presence:
     name: Presence
     description: Who counts as being home, and how long to wait before acting on it.

@@ -19,7 +19,7 @@ thermostat from Evohome, and decides which mode the thermostat should be in:
   normal schedule when the outside temperature is close to the scheduled setpoints.
 
 Someone arriving at an empty home is acted on right away, without waiting for the next
-interval.
+interval. So is the end of the away delay.
 
 Manual changes on the thermostat, such as a mode or a zone override set by hand, are
 left alone until they are cleared. If presence cannot be determined, for example while
@@ -34,7 +34,7 @@ Home Assistant is starting, the thermostat is left unchanged.
 | `username` | The e-mail address of the Evohome account. |
 | `password` | The password of the Evohome account. |
 | `location_name` | The name of the location, exactly as shown in the Evohome app. |
-| `away_mode` | The mode to switch to when no-one is home: `away`, `eco` (economy) or `custom`. |
+| `away_mode` | The mode to switch to when no-one is home: `away`, `eco` (economy), `custom` or `off`. |
 
 ### Presence
 

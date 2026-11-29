@@ -28,7 +28,7 @@ schema:
     username: email
     password: password
     location_name: str
-    away_mode: match(away|custom|eco)
+    away_mode: list(away|eco|custom|off)
   presence:
     entities:
       - str
