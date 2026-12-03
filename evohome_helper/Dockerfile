@@ -1,5 +1,4 @@
-ARG BUILD_FROM=ghcr.io/home-assistant/base-python:3.14-alpine3.23@sha256:7af3473d769217d2ea7f8a3b185757b2bae769abf274668f9c4fd9ad4ae77994
-FROM ${BUILD_FROM}
+FROM ghcr.io/home-assistant/base-python:3.14-alpine3.24@sha256:46e6dcc59946421e1b6e3736cde545dab88d53f72654824230a38cbbaf0088ab
 
 WORKDIR /opt/evohome-helper
 
