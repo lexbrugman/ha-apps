@@ -1,4 +1,4 @@
-FROM ghcr.io/home-assistant/base-python:3.14-alpine3.24@sha256:46e6dcc59946421e1b6e3736cde545dab88d53f72654824230a38cbbaf0088ab
+FROM ghcr.io/home-assistant/base-python:3.15-alpine3.24@sha256:028776e0357d99735476e66e60c324034b456ef65c43d76fb4e249df27ff98e6
 
 WORKDIR /opt/evohome-helper
 
