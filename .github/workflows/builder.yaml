@@ -54,7 +54,7 @@ jobs:
 
       - name: Get information
         id: info
-        uses: home-assistant/actions/helpers/info@50baf3a307f87100cf550d4ae127746595030d5d # master
+        uses: home-assistant/actions/helpers/info@b379f2a9b424a9f96f6a40905d6c60cf5dae277b # master
         with:
           path: "./${{ inputs.app }}"
 
